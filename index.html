@@ -999,7 +999,7 @@ function girisGoster(mesaj){
   setTimeout(()=>document.getElementById(kurulu?"girisSifre":"kurAnahtar").focus(),50);
 }
 async function ac(token,hatirla){
-  TOKEN=token;
+  TOKEN=token; // değişken ataması, gizli değer yok (gizli-tara: izinli)
   if(hatirla) depo.koy(K_ACIK,JSON.stringify({t:token,son:Date.now()+30*864e5}));
   document.getElementById("giris").hidden=true;
   await yenile();
