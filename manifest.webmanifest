@@ -1,0 +1,12 @@
+{
+  "name": "Kapı Takip",
+  "short_name": "Kapı Takip",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#2b3138",
+  "theme_color": "#2b3138",
+  "icons": [
+    { "src": "ikon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
